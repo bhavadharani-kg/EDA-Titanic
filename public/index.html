@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titanic Survival Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">TITANIC<span>.</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#predict">Prediction</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="tag">MACHINE LEARNING PROJECT</p>
+                <h1>Discover the Story Behind <span>Titanic Survival</span></h1>
+                <p class="hero-description">
+                    Explore passenger information and use machine learning
+                    to predict the probability of survival on the Titanic.
+                </p>
+                <a href="#predict" class="primary-btn">Try Prediction →</a>
+            </div>
+            <div class="hero-card">
+                <div class="ship-icon">🚢</div>
+                <h3>Titanic Survival Analysis</h3>
+                <p>Data Analysis · Machine Learning · Prediction</p>
+                <div class="status">● Prediction API Connected</div>
+            </div>
+        </section>
+
+        <section class="prediction-section" id="predict">
+            <div class="section-heading">
+                <p class="tag">MACHINE LEARNING</p>
+                <h2>Passenger Survival Prediction</h2>
+                <p>Enter passenger details to generate a prediction.</p>
+            </div>
+
+            <form id="predictionForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="pclass">Passenger Class</label>
+                        <select id="pclass" required>
+                            <option value="1">First Class</option>
+                            <option value="2">Second Class</option>
+                            <option value="3" selected>Third Class</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sex">Gender</label>
+                        <select id="sex" required>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" min="0" max="100" step="0.1" value="22" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="fare">Ticket Fare</label>
+                        <input type="number" id="fare" min="0" step="0.01" value="7.25" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sibsp">Siblings / Spouses</label>
+                        <input type="number" id="sibsp" min="0" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="parch">Parents / Children</label>
+                        <input type="number" id="parch" min="0" value="0" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="embarked">Port of Embarkation</label>
+                        <select id="embarked" required>
+                            <option value="S">Southampton (S)</option>
+                            <option value="C">Cherbourg (C)</option>
+                            <option value="Q">Queenstown (Q)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="alone">Travelling Alone?</label>
+                        <select id="alone" required>
+                            <option value="0">No</option>
+                            <option value="1">Yes</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" id="predictButton" class="primary-btn">
+                    Predict Survival
+                </button>
+
+                <p id="message" role="status"></p>
+            </form>
+
+            <div id="result" class="result-card" hidden>
+                <p class="tag">PREDICTION RESULT</p>
+                <h2 id="resultText"></h2>
+                <p>Survival probability</p>
+                <div class="probability-bar">
+                    <div id="probabilityFill"></div>
+                </div>
+                <h3 id="probabilityText"></h3>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <p class="tag">ABOUT THE PROJECT</p>
+            <h2>Understanding Titanic Survival</h2>
+            <p>
+                This project combines Exploratory Data Analysis and
+                Machine Learning to study passenger information and
+                predict survival outcomes using a trained model.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Titanic Survival Prediction | Machine Learning Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
